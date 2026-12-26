@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **C#** · Nível: **intermediário**
 
 ## O que é
@@ -18,6 +18,10 @@ Classe Produto encapsula dados; List<Produto> guarda o estoque; consultas LINQ f
 
 Requer .NET SDK: crie um projeto console, copie Program.cs e rode `dotnet run`.
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-Orientação a objetos, coleções genéricas e LINQ em C#.
+Neste projeto, desenvolvi e pratiquei:
+
+- Orientação a objetos em C#
+- Coleções genéricas (List<T>)
+- Consultas com LINQ
